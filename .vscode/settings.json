@@ -1,0 +1,18 @@
+{
+  // 저장할 때 자동으로 들여쓰기·줄 정리 (VS Code 기본 정리 도구 사용)
+  "editor.formatOnSave": true,
+  "[html]": { "editor.defaultFormatter": "vscode.html-language-features" },
+  "[css]": { "editor.defaultFormatter": "vscode.css-language-features" },
+  "[javascript]": { "editor.defaultFormatter": "vscode.typescript-language-features" },
+
+  // 들여쓰기는 공백 2칸으로 통일
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+
+  // 긴 줄을 억지로 자르지 않기 (한글 문장이 중간에 끊기지 않게)
+  "html.format.wrapLineLength": 0,
+
+  // 화면 밖으로 넘어가는 긴 줄은 보기에서만 줄바꿈
+  "editor.wordWrap": "on"
+}

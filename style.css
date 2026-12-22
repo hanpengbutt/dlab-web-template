@@ -46,7 +46,17 @@ h2 {
 }
 
 .links {
+  width: fit-content;
   background-color: #e8e8f0;
   padding: 16px 24px;
   border-radius: 16px;
+}
+
+li {
+  margin: 0 0 4px;
+}
+
+a {
+  color: #1f2937;
+  text-decoration: none;
 }

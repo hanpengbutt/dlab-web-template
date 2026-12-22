@@ -44,3 +44,9 @@ h2 {
   font-family: 'SchoolSafeOuting';
   color: #1ae1d4;
 }
+
+.links {
+  background-color: #e8e8f0;
+  padding: 16px 24px;
+  border-radius: 16px;
+}

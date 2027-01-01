@@ -82,3 +82,26 @@ a {
   color: #1f2937;
   text-decoration: none;
 }
+
+nav {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: normal;
+  flex-wrap: nowrap;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  font-family: 'SchoolSafeOuting';
+  font-weight: 700;
+  font-size: 40px;
+  border-bottom: 2px solid #1ae1d4;
+}
+
+nav a {
+  padding: 4px 12px;
+}
+
+.current {
+  background-color: #d1faf6;
+  border-radius: 8px;
+}
